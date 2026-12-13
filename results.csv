@@ -1,0 +1,18 @@
+patients,n_mutant,n_wildtype,model,AUC,CI_low,CI_high
+All,96,318,MRI,0.889,0.85,0.93
+All,96,318,Grade only,0.854,0.8,0.9
+All,96,318,Age + sex,0.898,0.86,0.93
+All,96,318,Grade + age + sex,0.956,0.93,0.98
+All,96,318,MRI + age + sex,0.905,0.86,0.94
+Grade 2,46,10,MRI,0.813,0.7,0.92
+Grade 2,46,10,Age + sex,0.857,0.72,0.96
+Grade 2,46,10,Grade + age + sex,0.85,0.69,0.96
+Grade 2,46,10,MRI + age + sex,0.859,0.76,0.95
+Grade 3,29,14,MRI,0.788,0.63,0.93
+Grade 3,29,14,Age + sex,0.877,0.75,0.96
+Grade 3,29,14,Grade + age + sex,0.882,0.77,0.97
+Grade 3,29,14,MRI + age + sex,0.82,0.67,0.95
+Grade 4,21,294,MRI,0.873,0.78,0.96
+Grade 4,21,294,Age + sex,0.906,0.82,0.97
+Grade 4,21,294,Grade + age + sex,0.909,0.82,0.97
+Grade 4,21,294,MRI + age + sex,0.916,0.84,0.98

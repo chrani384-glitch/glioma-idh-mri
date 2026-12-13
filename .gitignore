@@ -1,0 +1,6 @@
+*.npy
+*.pth
+*.safetensors
+data/
+.ipynb_checkpoints/
+__pycache__/
